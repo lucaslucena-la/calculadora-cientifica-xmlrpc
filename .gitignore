@@ -1,0 +1,49 @@
+# Compilados Java
+*.class
+
+# Pasta de build
+bin/
+
+# Logs
+*.log
+
+# Arquivos temporários
+*.tmp
+*.temp
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Configurações do VS Code
+.vscode/
+
+# Configurações do Eclipse
+.project
+.classpath
+.settings/
+
+# Configurações do IntelliJ
+.idea/
+*.iml
+
+# Arquivos de histórico
+historico.txt
+
+# Arquivos compactados
+*.zip
+*.tar
+*.rar
+
+# Backup
+*~
+*.bak
+
+# Saídas de execução
+out/
+
+# Dependências opcionais locais
+lib/
+
+# Arquivos gerados pelo Make
+*.o

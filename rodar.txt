@@ -1,0 +1,8 @@
+Compilar:
+javac -cp ".:xmlrpc-client-3.0rc1.jar:xmlrpc-common-3.0rc1.jar:xmlrpc-server-3.0rc1.jar:ws-commons-util-1.0.1.jar:commons-logging-1.0.4.jar" Exemplo2/*.java Exemplo2/xmlrpc/*.java Exemplo2/cliente/*.java
+
+Servidor:
+java -cp ".:xmlrpc-client-3.0rc1.jar:xmlrpc-common-3.0rc1.jar:xmlrpc-server-3.0rc1.jar:ws-commons-util-1.0.1.jar:commons-logging-1.0.4.jar" Exemplo2.RodarServidor
+
+Cliente:
+java -cp ".:xmlrpc-client-3.0rc1.jar:xmlrpc-common-3.0rc1.jar:xmlrpc-server-3.0rc1.jar:ws-commons-util-1.0.1.jar:commons-logging-1.0.4.jar" Exemplo2.RequisicaoCliente
